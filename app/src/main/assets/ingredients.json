@@ -1,0 +1,294 @@
+{
+  "meta": {
+    "_comment": "kcalPer100g values are approximate and must be verified against USDA FoodData Central before the final submission."
+  },
+  "ingredients": [
+    {
+      "key": "water",
+      "name": "Water",
+      "category": "Staples",
+      "kcalPer100g": 0,
+      "staple": true
+    },
+    {
+      "key": "salt",
+      "name": "Salt",
+      "category": "Staples",
+      "kcalPer100g": 0,
+      "staple": true
+    },
+    {
+      "key": "black_pepper",
+      "name": "Black pepper",
+      "category": "Spices",
+      "kcalPer100g": 251,
+      "staple": true
+    },
+    {
+      "key": "cooking_oil",
+      "name": "Cooking oil",
+      "category": "Staples",
+      "kcalPer100g": 884,
+      "staple": true
+    },
+    {
+      "key": "egg",
+      "name": "Egg",
+      "category": "Dairy & eggs",
+      "kcalPer100g": 143,
+      "staple": false
+    },
+    {
+      "key": "milk",
+      "name": "Milk",
+      "category": "Dairy & eggs",
+      "kcalPer100g": 61,
+      "staple": false
+    },
+    {
+      "key": "butter",
+      "name": "Butter",
+      "category": "Dairy & eggs",
+      "kcalPer100g": 717,
+      "staple": false
+    },
+    {
+      "key": "yoghurt",
+      "name": "Plain yoghurt",
+      "category": "Dairy & eggs",
+      "kcalPer100g": 61,
+      "staple": false
+    },
+    {
+      "key": "cheddar",
+      "name": "Cheddar cheese",
+      "category": "Dairy & eggs",
+      "kcalPer100g": 403,
+      "staple": false
+    },
+    {
+      "key": "onion",
+      "name": "Onion",
+      "category": "Vegetables",
+      "kcalPer100g": 40,
+      "staple": false
+    },
+    {
+      "key": "tomato",
+      "name": "Tomato",
+      "category": "Vegetables",
+      "kcalPer100g": 18,
+      "staple": false
+    },
+    {
+      "key": "garlic",
+      "name": "Garlic",
+      "category": "Vegetables",
+      "kcalPer100g": 149,
+      "staple": false
+    },
+    {
+      "key": "ginger",
+      "name": "Ginger",
+      "category": "Vegetables",
+      "kcalPer100g": 80,
+      "staple": false
+    },
+    {
+      "key": "potato",
+      "name": "Potato",
+      "category": "Vegetables",
+      "kcalPer100g": 77,
+      "staple": false
+    },
+    {
+      "key": "carrot",
+      "name": "Carrot",
+      "category": "Vegetables",
+      "kcalPer100g": 41,
+      "staple": false
+    },
+    {
+      "key": "cabbage",
+      "name": "Cabbage",
+      "category": "Vegetables",
+      "kcalPer100g": 25,
+      "staple": false
+    },
+    {
+      "key": "spinach",
+      "name": "Spinach",
+      "category": "Vegetables",
+      "kcalPer100g": 23,
+      "staple": false
+    },
+    {
+      "key": "cucumber",
+      "name": "Cucumber",
+      "category": "Vegetables",
+      "kcalPer100g": 15,
+      "staple": false
+    },
+    {
+      "key": "bell_pepper",
+      "name": "Bell pepper",
+      "category": "Vegetables",
+      "kcalPer100g": 31,
+      "staple": false
+    },
+    {
+      "key": "mushroom",
+      "name": "Mushroom",
+      "category": "Vegetables",
+      "kcalPer100g": 22,
+      "staple": false
+    },
+    {
+      "key": "green_chilli",
+      "name": "Green chilli",
+      "category": "Vegetables",
+      "kcalPer100g": 40,
+      "staple": false
+    },
+    {
+      "key": "coriander_leaves",
+      "name": "Coriander leaves",
+      "category": "Vegetables",
+      "kcalPer100g": 23,
+      "staple": false
+    },
+    {
+      "key": "banana",
+      "name": "Banana",
+      "category": "Fruits",
+      "kcalPer100g": 89,
+      "staple": false
+    },
+    {
+      "key": "lemon_juice",
+      "name": "Lemon juice",
+      "category": "Fruits",
+      "kcalPer100g": 22,
+      "staple": false
+    },
+    {
+      "key": "rice",
+      "name": "Rice (raw)",
+      "category": "Grains & pasta",
+      "kcalPer100g": 365,
+      "staple": false
+    },
+    {
+      "key": "spaghetti",
+      "name": "Spaghetti (dry)",
+      "category": "Grains & pasta",
+      "kcalPer100g": 371,
+      "staple": false
+    },
+    {
+      "key": "oats",
+      "name": "Rolled oats",
+      "category": "Grains & pasta",
+      "kcalPer100g": 389,
+      "staple": false
+    },
+    {
+      "key": "bread",
+      "name": "Bread (white)",
+      "category": "Grains & pasta",
+      "kcalPer100g": 265,
+      "staple": false
+    },
+    {
+      "key": "red_lentils",
+      "name": "Red lentils (dry)",
+      "category": "Legumes",
+      "kcalPer100g": 352,
+      "staple": false
+    },
+    {
+      "key": "chickpeas",
+      "name": "Chickpeas (cooked)",
+      "category": "Legumes",
+      "kcalPer100g": 164,
+      "staple": false
+    },
+    {
+      "key": "chicken_breast",
+      "name": "Chicken breast",
+      "category": "Meat & fish",
+      "kcalPer100g": 165,
+      "staple": false
+    },
+    {
+      "key": "white_fish",
+      "name": "White fish fillet",
+      "category": "Meat & fish",
+      "kcalPer100g": 96,
+      "staple": false
+    },
+    {
+      "key": "tuna",
+      "name": "Canned tuna (in water)",
+      "category": "Meat & fish",
+      "kcalPer100g": 116,
+      "staple": false
+    },
+    {
+      "key": "coconut_milk",
+      "name": "Coconut milk",
+      "category": "Pantry",
+      "kcalPer100g": 197,
+      "staple": false
+    },
+    {
+      "key": "grated_coconut",
+      "name": "Grated coconut",
+      "category": "Pantry",
+      "kcalPer100g": 354,
+      "staple": false
+    },
+    {
+      "key": "soy_sauce",
+      "name": "Soy sauce",
+      "category": "Pantry",
+      "kcalPer100g": 53,
+      "staple": false
+    },
+    {
+      "key": "honey",
+      "name": "Honey",
+      "category": "Pantry",
+      "kcalPer100g": 304,
+      "staple": false
+    },
+    {
+      "key": "baking_powder",
+      "name": "Baking powder",
+      "category": "Pantry",
+      "kcalPer100g": 53,
+      "staple": false
+    },
+    {
+      "key": "curry_powder",
+      "name": "Curry powder",
+      "category": "Spices",
+      "kcalPer100g": 325,
+      "staple": false
+    },
+    {
+      "key": "turmeric",
+      "name": "Turmeric powder",
+      "category": "Spices",
+      "kcalPer100g": 312,
+      "staple": false
+    },
+    {
+      "key": "chilli_powder",
+      "name": "Chilli powder",
+      "category": "Spices",
+      "kcalPer100g": 282,
+      "staple": false
+    }
+  ]
+}

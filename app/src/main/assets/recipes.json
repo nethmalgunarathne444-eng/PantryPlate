@@ -1,0 +1,731 @@
+{
+  "recipes": [
+    {
+      "id": 1,
+      "name": "Tomato omelette",
+      "description": "A quick, soft omelette with onion and tomato.",
+      "servings": 1,
+      "prepMinutes": 10,
+      "ingredients": [
+        {
+          "ingredient": "egg",
+          "grams": 150
+        },
+        {
+          "ingredient": "tomato",
+          "grams": 80
+        },
+        {
+          "ingredient": "onion",
+          "grams": 40
+        },
+        {
+          "ingredient": "cooking_oil",
+          "grams": 10
+        },
+        {
+          "ingredient": "salt",
+          "grams": 1
+        },
+        {
+          "ingredient": "black_pepper",
+          "grams": 1,
+          "optional": true
+        }
+      ],
+      "steps": [
+        "Chop the onion and tomato finely.",
+        "Beat the eggs with a pinch of salt.",
+        "Fry the onion in oil until soft, add the tomato and cook for 2 minutes.",
+        "Pour in the eggs, cook gently until set, then fold and serve."
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Egg fried rice",
+      "description": "Day-old rice stir-fried with egg and vegetables.",
+      "servings": 2,
+      "prepMinutes": 20,
+      "ingredients": [
+        {
+          "ingredient": "rice",
+          "grams": 180
+        },
+        {
+          "ingredient": "egg",
+          "grams": 100
+        },
+        {
+          "ingredient": "onion",
+          "grams": 60
+        },
+        {
+          "ingredient": "carrot",
+          "grams": 50
+        },
+        {
+          "ingredient": "cooking_oil",
+          "grams": 20
+        },
+        {
+          "ingredient": "soy_sauce",
+          "grams": 15
+        },
+        {
+          "ingredient": "salt",
+          "grams": 1
+        }
+      ],
+      "steps": [
+        "Cook the rice, spread it out and let it cool.",
+        "Dice the onion and carrot.",
+        "Scramble the eggs in hot oil and set aside.",
+        "Stir-fry onion and carrot for 3 minutes, add the rice and soy sauce.",
+        "Mix the eggs back in and season with salt."
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Red lentil dhal",
+      "description": "A creamy, mildly spiced lentil curry.",
+      "servings": 3,
+      "prepMinutes": 30,
+      "ingredients": [
+        {
+          "ingredient": "red_lentils",
+          "grams": 150
+        },
+        {
+          "ingredient": "coconut_milk",
+          "grams": 100
+        },
+        {
+          "ingredient": "onion",
+          "grams": 60
+        },
+        {
+          "ingredient": "garlic",
+          "grams": 10
+        },
+        {
+          "ingredient": "turmeric",
+          "grams": 2
+        },
+        {
+          "ingredient": "green_chilli",
+          "grams": 10,
+          "optional": true
+        },
+        {
+          "ingredient": "curry_powder",
+          "grams": 5
+        },
+        {
+          "ingredient": "cooking_oil",
+          "grams": 10
+        },
+        {
+          "ingredient": "salt",
+          "grams": 3
+        },
+        {
+          "ingredient": "water",
+          "grams": 600
+        }
+      ],
+      "steps": [
+        "Rinse the lentils and boil them in water with the turmeric until soft, about 15 minutes.",
+        "Fry the onion, garlic and chilli in oil, add the curry powder.",
+        "Add the fried mixture and the coconut milk to the lentils.",
+        "Simmer for 5 minutes and add salt to taste."
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Coconut sambol",
+      "description": "A fresh, tangy coconut relish.",
+      "servings": 4,
+      "prepMinutes": 10,
+      "ingredients": [
+        {
+          "ingredient": "grated_coconut",
+          "grams": 100
+        },
+        {
+          "ingredient": "onion",
+          "grams": 40
+        },
+        {
+          "ingredient": "chilli_powder",
+          "grams": 4
+        },
+        {
+          "ingredient": "lemon_juice",
+          "grams": 15
+        },
+        {
+          "ingredient": "salt",
+          "grams": 2
+        }
+      ],
+      "steps": [
+        "Chop the onion very finely.",
+        "Mix all ingredients and rub them together by hand until the coconut turns evenly red.",
+        "Serve fresh with rice or bread."
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Tomato garlic spaghetti",
+      "description": "Simple pasta with a fresh tomato and garlic sauce.",
+      "servings": 2,
+      "prepMinutes": 25,
+      "ingredients": [
+        {
+          "ingredient": "spaghetti",
+          "grams": 160
+        },
+        {
+          "ingredient": "tomato",
+          "grams": 300
+        },
+        {
+          "ingredient": "garlic",
+          "grams": 15
+        },
+        {
+          "ingredient": "cooking_oil",
+          "grams": 20
+        },
+        {
+          "ingredient": "salt",
+          "grams": 3
+        },
+        {
+          "ingredient": "black_pepper",
+          "grams": 1,
+          "optional": true
+        }
+      ],
+      "steps": [
+        "Boil the spaghetti in salted water until just tender.",
+        "Fry sliced garlic in oil for 30 seconds.",
+        "Add chopped tomato and cook for 10 minutes into a sauce.",
+        "Toss the drained spaghetti in the sauce and serve."
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Chicken vegetable stir-fry",
+      "description": "Quick stir-fry with chicken and colourful vegetables.",
+      "servings": 2,
+      "prepMinutes": 25,
+      "ingredients": [
+        {
+          "ingredient": "chicken_breast",
+          "grams": 250
+        },
+        {
+          "ingredient": "bell_pepper",
+          "grams": 100
+        },
+        {
+          "ingredient": "carrot",
+          "grams": 100
+        },
+        {
+          "ingredient": "onion",
+          "grams": 60
+        },
+        {
+          "ingredient": "garlic",
+          "grams": 10
+        },
+        {
+          "ingredient": "ginger",
+          "grams": 10
+        },
+        {
+          "ingredient": "soy_sauce",
+          "grams": 20
+        },
+        {
+          "ingredient": "cooking_oil",
+          "grams": 20
+        }
+      ],
+      "steps": [
+        "Slice the chicken and vegetables into thin strips.",
+        "Stir-fry the chicken in hot oil until cooked through, then remove.",
+        "Fry garlic, ginger and the vegetables for 4 minutes.",
+        "Return the chicken, add soy sauce and toss for 1 minute."
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Creamy mashed potato",
+      "description": "Smooth mashed potato with butter and milk.",
+      "servings": 3,
+      "prepMinutes": 30,
+      "ingredients": [
+        {
+          "ingredient": "potato",
+          "grams": 500
+        },
+        {
+          "ingredient": "milk",
+          "grams": 100
+        },
+        {
+          "ingredient": "butter",
+          "grams": 30
+        },
+        {
+          "ingredient": "salt",
+          "grams": 3
+        }
+      ],
+      "steps": [
+        "Peel and cut the potatoes, boil until soft.",
+        "Drain and mash.",
+        "Stir in warm milk and butter, then season with salt."
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Banana oat pancakes",
+      "description": "Thick pancakes sweetened by banana.",
+      "servings": 2,
+      "prepMinutes": 20,
+      "ingredients": [
+        {
+          "ingredient": "banana",
+          "grams": 200
+        },
+        {
+          "ingredient": "egg",
+          "grams": 100
+        },
+        {
+          "ingredient": "oats",
+          "grams": 100
+        },
+        {
+          "ingredient": "milk",
+          "grams": 60
+        },
+        {
+          "ingredient": "baking_powder",
+          "grams": 4
+        },
+        {
+          "ingredient": "cooking_oil",
+          "grams": 10
+        }
+      ],
+      "steps": [
+        "Mash the banana and mix with the eggs and milk.",
+        "Stir in the oats and baking powder and rest for 5 minutes.",
+        "Cook spoonfuls in a lightly oiled pan until golden on both sides."
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Simple vegetable soup",
+      "description": "A light soup from everyday vegetables.",
+      "servings": 3,
+      "prepMinutes": 35,
+      "ingredients": [
+        {
+          "ingredient": "carrot",
+          "grams": 100
+        },
+        {
+          "ingredient": "potato",
+          "grams": 150
+        },
+        {
+          "ingredient": "onion",
+          "grams": 60
+        },
+        {
+          "ingredient": "cabbage",
+          "grams": 100
+        },
+        {
+          "ingredient": "garlic",
+          "grams": 8
+        },
+        {
+          "ingredient": "cooking_oil",
+          "grams": 10
+        },
+        {
+          "ingredient": "salt",
+          "grams": 3
+        },
+        {
+          "ingredient": "black_pepper",
+          "grams": 1,
+          "optional": true
+        },
+        {
+          "ingredient": "water",
+          "grams": 900
+        }
+      ],
+      "steps": [
+        "Chop all the vegetables.",
+        "Soften the onion and garlic in oil.",
+        "Add the other vegetables and the water, simmer for 20 minutes.",
+        "Season with salt and pepper."
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Cucumber yoghurt salad",
+      "description": "Cooling side dish with cucumber and yoghurt.",
+      "servings": 2,
+      "prepMinutes": 10,
+      "ingredients": [
+        {
+          "ingredient": "cucumber",
+          "grams": 200
+        },
+        {
+          "ingredient": "yoghurt",
+          "grams": 200
+        },
+        {
+          "ingredient": "lemon_juice",
+          "grams": 10
+        },
+        {
+          "ingredient": "salt",
+          "grams": 2
+        },
+        {
+          "ingredient": "coriander_leaves",
+          "grams": 5,
+          "optional": true
+        }
+      ],
+      "steps": [
+        "Dice the cucumber.",
+        "Mix with yoghurt, lemon juice and salt.",
+        "Top with chopped coriander and chill before serving."
+      ]
+    },
+    {
+      "id": 11,
+      "name": "Tuna sandwich",
+      "description": "Easy sandwich filling from canned tuna.",
+      "servings": 2,
+      "prepMinutes": 10,
+      "ingredients": [
+        {
+          "ingredient": "bread",
+          "grams": 120
+        },
+        {
+          "ingredient": "tuna",
+          "grams": 120
+        },
+        {
+          "ingredient": "onion",
+          "grams": 30,
+          "optional": true
+        },
+        {
+          "ingredient": "lemon_juice",
+          "grams": 5
+        },
+        {
+          "ingredient": "cucumber",
+          "grams": 50,
+          "optional": true
+        },
+        {
+          "ingredient": "black_pepper",
+          "grams": 1,
+          "optional": true
+        }
+      ],
+      "steps": [
+        "Drain the tuna and flake it.",
+        "Mix with finely chopped onion, lemon juice and pepper.",
+        "Spread on bread and add cucumber slices."
+      ]
+    },
+    {
+      "id": 12,
+      "name": "Potato curry",
+      "description": "A coconut-based potato curry.",
+      "servings": 3,
+      "prepMinutes": 35,
+      "ingredients": [
+        {
+          "ingredient": "potato",
+          "grams": 400
+        },
+        {
+          "ingredient": "onion",
+          "grams": 80
+        },
+        {
+          "ingredient": "tomato",
+          "grams": 80
+        },
+        {
+          "ingredient": "curry_powder",
+          "grams": 8
+        },
+        {
+          "ingredient": "turmeric",
+          "grams": 2
+        },
+        {
+          "ingredient": "green_chilli",
+          "grams": 10,
+          "optional": true
+        },
+        {
+          "ingredient": "coconut_milk",
+          "grams": 100
+        },
+        {
+          "ingredient": "cooking_oil",
+          "grams": 15
+        },
+        {
+          "ingredient": "salt",
+          "grams": 3
+        },
+        {
+          "ingredient": "water",
+          "grams": 200
+        }
+      ],
+      "steps": [
+        "Cube the potatoes.",
+        "Fry the onion in oil, add the spices and tomato.",
+        "Add potatoes and water, cook until nearly tender.",
+        "Pour in the coconut milk and simmer 5 minutes."
+      ]
+    },
+    {
+      "id": 13,
+      "name": "Spinach egg scramble",
+      "description": "Soft scrambled eggs with wilted spinach.",
+      "servings": 2,
+      "prepMinutes": 10,
+      "ingredients": [
+        {
+          "ingredient": "egg",
+          "grams": 150
+        },
+        {
+          "ingredient": "spinach",
+          "grams": 100
+        },
+        {
+          "ingredient": "onion",
+          "grams": 40
+        },
+        {
+          "ingredient": "butter",
+          "grams": 10
+        },
+        {
+          "ingredient": "salt",
+          "grams": 2
+        },
+        {
+          "ingredient": "black_pepper",
+          "grams": 1,
+          "optional": true
+        }
+      ],
+      "steps": [
+        "Melt the butter and soften the chopped onion.",
+        "Add the spinach and cook until wilted.",
+        "Pour in the beaten eggs and stir gently until just set."
+      ]
+    },
+    {
+      "id": 14,
+      "name": "Chickpea salad",
+      "description": "Protein-rich salad with tomato and cucumber.",
+      "servings": 2,
+      "prepMinutes": 10,
+      "ingredients": [
+        {
+          "ingredient": "chickpeas",
+          "grams": 240
+        },
+        {
+          "ingredient": "tomato",
+          "grams": 150
+        },
+        {
+          "ingredient": "cucumber",
+          "grams": 100
+        },
+        {
+          "ingredient": "onion",
+          "grams": 40
+        },
+        {
+          "ingredient": "lemon_juice",
+          "grams": 20
+        },
+        {
+          "ingredient": "cooking_oil",
+          "grams": 15
+        },
+        {
+          "ingredient": "salt",
+          "grams": 2
+        }
+      ],
+      "steps": [
+        "Drain the chickpeas.",
+        "Dice the vegetables.",
+        "Combine everything with oil, lemon juice and salt."
+      ]
+    },
+    {
+      "id": 15,
+      "name": "Simple fish curry",
+      "description": "Light fish curry with tomato and coconut milk.",
+      "servings": 3,
+      "prepMinutes": 35,
+      "ingredients": [
+        {
+          "ingredient": "white_fish",
+          "grams": 300
+        },
+        {
+          "ingredient": "tomato",
+          "grams": 100
+        },
+        {
+          "ingredient": "onion",
+          "grams": 80
+        },
+        {
+          "ingredient": "garlic",
+          "grams": 10
+        },
+        {
+          "ingredient": "ginger",
+          "grams": 10
+        },
+        {
+          "ingredient": "turmeric",
+          "grams": 2
+        },
+        {
+          "ingredient": "chilli_powder",
+          "grams": 4
+        },
+        {
+          "ingredient": "coconut_milk",
+          "grams": 100
+        },
+        {
+          "ingredient": "cooking_oil",
+          "grams": 15
+        },
+        {
+          "ingredient": "salt",
+          "grams": 3
+        },
+        {
+          "ingredient": "water",
+          "grams": 150
+        }
+      ],
+      "steps": [
+        "Cut the fish into pieces and rub with turmeric and salt.",
+        "Fry onion, garlic and ginger in oil, then add chilli powder and tomato.",
+        "Add water and coconut milk and bring to a gentle simmer.",
+        "Add the fish and cook 8 minutes without stirring too much."
+      ]
+    },
+    {
+      "id": 16,
+      "name": "Mushroom cheese toast",
+      "description": "Garlic mushrooms melted under cheese on toast.",
+      "servings": 2,
+      "prepMinutes": 15,
+      "ingredients": [
+        {
+          "ingredient": "bread",
+          "grams": 120
+        },
+        {
+          "ingredient": "mushroom",
+          "grams": 150
+        },
+        {
+          "ingredient": "cheddar",
+          "grams": 60
+        },
+        {
+          "ingredient": "butter",
+          "grams": 10
+        },
+        {
+          "ingredient": "garlic",
+          "grams": 5
+        },
+        {
+          "ingredient": "salt",
+          "grams": 1
+        },
+        {
+          "ingredient": "black_pepper",
+          "grams": 1,
+          "optional": true
+        }
+      ],
+      "steps": [
+        "Slice the mushrooms and mince the garlic.",
+        "Fry both in butter until the liquid has evaporated, season with salt.",
+        "Toast the bread, top with mushrooms and grated cheese.",
+        "Grill until the cheese melts."
+      ]
+    },
+    {
+      "id": 17,
+      "name": "Honey banana yoghurt bowl",
+      "description": "Quick breakfast bowl with oats and honey.",
+      "servings": 2,
+      "prepMinutes": 5,
+      "ingredients": [
+        {
+          "ingredient": "banana",
+          "grams": 150
+        },
+        {
+          "ingredient": "yoghurt",
+          "grams": 200
+        },
+        {
+          "ingredient": "oats",
+          "grams": 40
+        },
+        {
+          "ingredient": "honey",
+          "grams": 15
+        }
+      ],
+      "steps": [
+        "Slice the banana.",
+        "Spoon yoghurt into two bowls.",
+        "Top with banana and oats and drizzle with honey."
+      ]
+    }
+  ]
+}
