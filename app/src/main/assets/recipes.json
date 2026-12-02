@@ -7,31 +7,12 @@
       "servings": 1,
       "prepMinutes": 10,
       "ingredients": [
-        {
-          "ingredient": "egg",
-          "grams": 150
-        },
-        {
-          "ingredient": "tomato",
-          "grams": 80
-        },
-        {
-          "ingredient": "onion",
-          "grams": 40
-        },
-        {
-          "ingredient": "cooking_oil",
-          "grams": 10
-        },
-        {
-          "ingredient": "salt",
-          "grams": 1
-        },
-        {
-          "ingredient": "black_pepper",
-          "grams": 1,
-          "optional": true
-        }
+        { "ingredient": "egg", "grams": 150 },
+        { "ingredient": "tomato", "grams": 80 },
+        { "ingredient": "onion", "grams": 40 },
+        { "ingredient": "cooking_oil", "grams": 10 },
+        { "ingredient": "salt", "grams": 1 },
+        { "ingredient": "black_pepper", "grams": 1, "optional": true }
       ],
       "steps": [
         "Chop the onion and tomato finely.",
@@ -47,34 +28,13 @@
       "servings": 2,
       "prepMinutes": 20,
       "ingredients": [
-        {
-          "ingredient": "rice",
-          "grams": 180
-        },
-        {
-          "ingredient": "egg",
-          "grams": 100
-        },
-        {
-          "ingredient": "onion",
-          "grams": 60
-        },
-        {
-          "ingredient": "carrot",
-          "grams": 50
-        },
-        {
-          "ingredient": "cooking_oil",
-          "grams": 20
-        },
-        {
-          "ingredient": "soy_sauce",
-          "grams": 15
-        },
-        {
-          "ingredient": "salt",
-          "grams": 1
-        }
+        { "ingredient": "rice", "grams": 180 },
+        { "ingredient": "egg", "grams": 100 },
+        { "ingredient": "onion", "grams": 60 },
+        { "ingredient": "carrot", "grams": 50 },
+        { "ingredient": "cooking_oil", "grams": 20 },
+        { "ingredient": "soy_sauce", "grams": 15 },
+        { "ingredient": "salt", "grams": 1 }
       ],
       "steps": [
         "Cook the rice, spread it out and let it cool.",
@@ -91,47 +51,16 @@
       "servings": 3,
       "prepMinutes": 30,
       "ingredients": [
-        {
-          "ingredient": "red_lentils",
-          "grams": 150
-        },
-        {
-          "ingredient": "coconut_milk",
-          "grams": 100
-        },
-        {
-          "ingredient": "onion",
-          "grams": 60
-        },
-        {
-          "ingredient": "garlic",
-          "grams": 10
-        },
-        {
-          "ingredient": "turmeric",
-          "grams": 2
-        },
-        {
-          "ingredient": "green_chilli",
-          "grams": 10,
-          "optional": true
-        },
-        {
-          "ingredient": "curry_powder",
-          "grams": 5
-        },
-        {
-          "ingredient": "cooking_oil",
-          "grams": 10
-        },
-        {
-          "ingredient": "salt",
-          "grams": 3
-        },
-        {
-          "ingredient": "water",
-          "grams": 600
-        }
+        { "ingredient": "red_lentils", "grams": 150 },
+        { "ingredient": "coconut_milk", "grams": 100 },
+        { "ingredient": "onion", "grams": 60 },
+        { "ingredient": "garlic", "grams": 10 },
+        { "ingredient": "turmeric", "grams": 2 },
+        { "ingredient": "green_chilli", "grams": 10, "optional": true },
+        { "ingredient": "curry_powder", "grams": 5 },
+        { "ingredient": "cooking_oil", "grams": 10 },
+        { "ingredient": "salt", "grams": 3 },
+        { "ingredient": "water", "grams": 600 }
       ],
       "steps": [
         "Rinse the lentils and boil them in water with the turmeric until soft, about 15 minutes.",
@@ -147,26 +76,11 @@
       "servings": 4,
       "prepMinutes": 10,
       "ingredients": [
-        {
-          "ingredient": "grated_coconut",
-          "grams": 100
-        },
-        {
-          "ingredient": "onion",
-          "grams": 40
-        },
-        {
-          "ingredient": "chilli_powder",
-          "grams": 4
-        },
-        {
-          "ingredient": "lemon_juice",
-          "grams": 15
-        },
-        {
-          "ingredient": "salt",
-          "grams": 2
-        }
+        { "ingredient": "grated_coconut", "grams": 100 },
+        { "ingredient": "onion", "grams": 40 },
+        { "ingredient": "chilli_powder", "grams": 4 },
+        { "ingredient": "lemon_juice", "grams": 15 },
+        { "ingredient": "salt", "grams": 2 }
       ],
       "steps": [
         "Chop the onion very finely.",
@@ -181,31 +95,12 @@
       "servings": 2,
       "prepMinutes": 25,
       "ingredients": [
-        {
-          "ingredient": "spaghetti",
-          "grams": 160
-        },
-        {
-          "ingredient": "tomato",
-          "grams": 300
-        },
-        {
-          "ingredient": "garlic",
-          "grams": 15
-        },
-        {
-          "ingredient": "cooking_oil",
-          "grams": 20
-        },
-        {
-          "ingredient": "salt",
-          "grams": 3
-        },
-        {
-          "ingredient": "black_pepper",
-          "grams": 1,
-          "optional": true
-        }
+        { "ingredient": "spaghetti", "grams": 160 },
+        { "ingredient": "tomato", "grams": 300 },
+        { "ingredient": "garlic", "grams": 15 },
+        { "ingredient": "cooking_oil", "grams": 20 },
+        { "ingredient": "salt", "grams": 3 },
+        { "ingredient": "black_pepper", "grams": 1, "optional": true }
       ],
       "steps": [
         "Boil the spaghetti in salted water until just tender.",
@@ -221,38 +116,14 @@
       "servings": 2,
       "prepMinutes": 25,
       "ingredients": [
-        {
-          "ingredient": "chicken_breast",
-          "grams": 250
-        },
-        {
-          "ingredient": "bell_pepper",
-          "grams": 100
-        },
-        {
-          "ingredient": "carrot",
-          "grams": 100
-        },
-        {
-          "ingredient": "onion",
-          "grams": 60
-        },
-        {
-          "ingredient": "garlic",
-          "grams": 10
-        },
-        {
-          "ingredient": "ginger",
-          "grams": 10
-        },
-        {
-          "ingredient": "soy_sauce",
-          "grams": 20
-        },
-        {
-          "ingredient": "cooking_oil",
-          "grams": 20
-        }
+        { "ingredient": "chicken_breast", "grams": 250 },
+        { "ingredient": "bell_pepper", "grams": 100 },
+        { "ingredient": "carrot", "grams": 100 },
+        { "ingredient": "onion", "grams": 60 },
+        { "ingredient": "garlic", "grams": 10 },
+        { "ingredient": "ginger", "grams": 10 },
+        { "ingredient": "soy_sauce", "grams": 20 },
+        { "ingredient": "cooking_oil", "grams": 20 }
       ],
       "steps": [
         "Slice the chicken and vegetables into thin strips.",
@@ -268,22 +139,10 @@
       "servings": 3,
       "prepMinutes": 30,
       "ingredients": [
-        {
-          "ingredient": "potato",
-          "grams": 500
-        },
-        {
-          "ingredient": "milk",
-          "grams": 100
-        },
-        {
-          "ingredient": "butter",
-          "grams": 30
-        },
-        {
-          "ingredient": "salt",
-          "grams": 3
-        }
+        { "ingredient": "potato", "grams": 500 },
+        { "ingredient": "milk", "grams": 100 },
+        { "ingredient": "butter", "grams": 30 },
+        { "ingredient": "salt", "grams": 3 }
       ],
       "steps": [
         "Peel and cut the potatoes, boil until soft.",
@@ -298,30 +157,12 @@
       "servings": 2,
       "prepMinutes": 20,
       "ingredients": [
-        {
-          "ingredient": "banana",
-          "grams": 200
-        },
-        {
-          "ingredient": "egg",
-          "grams": 100
-        },
-        {
-          "ingredient": "oats",
-          "grams": 100
-        },
-        {
-          "ingredient": "milk",
-          "grams": 60
-        },
-        {
-          "ingredient": "baking_powder",
-          "grams": 4
-        },
-        {
-          "ingredient": "cooking_oil",
-          "grams": 10
-        }
+        { "ingredient": "banana", "grams": 200 },
+        { "ingredient": "egg", "grams": 100 },
+        { "ingredient": "oats", "grams": 100 },
+        { "ingredient": "milk", "grams": 60 },
+        { "ingredient": "baking_powder", "grams": 4 },
+        { "ingredient": "cooking_oil", "grams": 10 }
       ],
       "steps": [
         "Mash the banana and mix with the eggs and milk.",
@@ -336,43 +177,15 @@
       "servings": 3,
       "prepMinutes": 35,
       "ingredients": [
-        {
-          "ingredient": "carrot",
-          "grams": 100
-        },
-        {
-          "ingredient": "potato",
-          "grams": 150
-        },
-        {
-          "ingredient": "onion",
-          "grams": 60
-        },
-        {
-          "ingredient": "cabbage",
-          "grams": 100
-        },
-        {
-          "ingredient": "garlic",
-          "grams": 8
-        },
-        {
-          "ingredient": "cooking_oil",
-          "grams": 10
-        },
-        {
-          "ingredient": "salt",
-          "grams": 3
-        },
-        {
-          "ingredient": "black_pepper",
-          "grams": 1,
-          "optional": true
-        },
-        {
-          "ingredient": "water",
-          "grams": 900
-        }
+        { "ingredient": "carrot", "grams": 100 },
+        { "ingredient": "potato", "grams": 150 },
+        { "ingredient": "onion", "grams": 60 },
+        { "ingredient": "cabbage", "grams": 100 },
+        { "ingredient": "garlic", "grams": 8 },
+        { "ingredient": "cooking_oil", "grams": 10 },
+        { "ingredient": "salt", "grams": 3 },
+        { "ingredient": "black_pepper", "grams": 1, "optional": true },
+        { "ingredient": "water", "grams": 900 }
       ],
       "steps": [
         "Chop all the vegetables.",
@@ -388,27 +201,11 @@
       "servings": 2,
       "prepMinutes": 10,
       "ingredients": [
-        {
-          "ingredient": "cucumber",
-          "grams": 200
-        },
-        {
-          "ingredient": "yoghurt",
-          "grams": 200
-        },
-        {
-          "ingredient": "lemon_juice",
-          "grams": 10
-        },
-        {
-          "ingredient": "salt",
-          "grams": 2
-        },
-        {
-          "ingredient": "coriander_leaves",
-          "grams": 5,
-          "optional": true
-        }
+        { "ingredient": "cucumber", "grams": 200 },
+        { "ingredient": "yoghurt", "grams": 200 },
+        { "ingredient": "lemon_juice", "grams": 10 },
+        { "ingredient": "salt", "grams": 2 },
+        { "ingredient": "coriander_leaves", "grams": 5, "optional": true }
       ],
       "steps": [
         "Dice the cucumber.",
@@ -423,33 +220,12 @@
       "servings": 2,
       "prepMinutes": 10,
       "ingredients": [
-        {
-          "ingredient": "bread",
-          "grams": 120
-        },
-        {
-          "ingredient": "tuna",
-          "grams": 120
-        },
-        {
-          "ingredient": "onion",
-          "grams": 30,
-          "optional": true
-        },
-        {
-          "ingredient": "lemon_juice",
-          "grams": 5
-        },
-        {
-          "ingredient": "cucumber",
-          "grams": 50,
-          "optional": true
-        },
-        {
-          "ingredient": "black_pepper",
-          "grams": 1,
-          "optional": true
-        }
+        { "ingredient": "bread", "grams": 120 },
+        { "ingredient": "tuna", "grams": 120 },
+        { "ingredient": "onion", "grams": 30, "optional": true },
+        { "ingredient": "lemon_juice", "grams": 5 },
+        { "ingredient": "cucumber", "grams": 50, "optional": true },
+        { "ingredient": "black_pepper", "grams": 1, "optional": true }
       ],
       "steps": [
         "Drain the tuna and flake it.",
@@ -464,47 +240,16 @@
       "servings": 3,
       "prepMinutes": 35,
       "ingredients": [
-        {
-          "ingredient": "potato",
-          "grams": 400
-        },
-        {
-          "ingredient": "onion",
-          "grams": 80
-        },
-        {
-          "ingredient": "tomato",
-          "grams": 80
-        },
-        {
-          "ingredient": "curry_powder",
-          "grams": 8
-        },
-        {
-          "ingredient": "turmeric",
-          "grams": 2
-        },
-        {
-          "ingredient": "green_chilli",
-          "grams": 10,
-          "optional": true
-        },
-        {
-          "ingredient": "coconut_milk",
-          "grams": 100
-        },
-        {
-          "ingredient": "cooking_oil",
-          "grams": 15
-        },
-        {
-          "ingredient": "salt",
-          "grams": 3
-        },
-        {
-          "ingredient": "water",
-          "grams": 200
-        }
+        { "ingredient": "potato", "grams": 400 },
+        { "ingredient": "onion", "grams": 80 },
+        { "ingredient": "tomato", "grams": 80 },
+        { "ingredient": "curry_powder", "grams": 8 },
+        { "ingredient": "turmeric", "grams": 2 },
+        { "ingredient": "green_chilli", "grams": 10, "optional": true },
+        { "ingredient": "coconut_milk", "grams": 100 },
+        { "ingredient": "cooking_oil", "grams": 15 },
+        { "ingredient": "salt", "grams": 3 },
+        { "ingredient": "water", "grams": 200 }
       ],
       "steps": [
         "Cube the potatoes.",
@@ -520,31 +265,12 @@
       "servings": 2,
       "prepMinutes": 10,
       "ingredients": [
-        {
-          "ingredient": "egg",
-          "grams": 150
-        },
-        {
-          "ingredient": "spinach",
-          "grams": 100
-        },
-        {
-          "ingredient": "onion",
-          "grams": 40
-        },
-        {
-          "ingredient": "butter",
-          "grams": 10
-        },
-        {
-          "ingredient": "salt",
-          "grams": 2
-        },
-        {
-          "ingredient": "black_pepper",
-          "grams": 1,
-          "optional": true
-        }
+        { "ingredient": "egg", "grams": 150 },
+        { "ingredient": "spinach", "grams": 100 },
+        { "ingredient": "onion", "grams": 40 },
+        { "ingredient": "butter", "grams": 10 },
+        { "ingredient": "salt", "grams": 2 },
+        { "ingredient": "black_pepper", "grams": 1, "optional": true }
       ],
       "steps": [
         "Melt the butter and soften the chopped onion.",
@@ -559,34 +285,13 @@
       "servings": 2,
       "prepMinutes": 10,
       "ingredients": [
-        {
-          "ingredient": "chickpeas",
-          "grams": 240
-        },
-        {
-          "ingredient": "tomato",
-          "grams": 150
-        },
-        {
-          "ingredient": "cucumber",
-          "grams": 100
-        },
-        {
-          "ingredient": "onion",
-          "grams": 40
-        },
-        {
-          "ingredient": "lemon_juice",
-          "grams": 20
-        },
-        {
-          "ingredient": "cooking_oil",
-          "grams": 15
-        },
-        {
-          "ingredient": "salt",
-          "grams": 2
-        }
+        { "ingredient": "chickpeas", "grams": 240 },
+        { "ingredient": "tomato", "grams": 150 },
+        { "ingredient": "cucumber", "grams": 100 },
+        { "ingredient": "onion", "grams": 40 },
+        { "ingredient": "lemon_juice", "grams": 20 },
+        { "ingredient": "cooking_oil", "grams": 15 },
+        { "ingredient": "salt", "grams": 2 }
       ],
       "steps": [
         "Drain the chickpeas.",
@@ -601,50 +306,17 @@
       "servings": 3,
       "prepMinutes": 35,
       "ingredients": [
-        {
-          "ingredient": "white_fish",
-          "grams": 300
-        },
-        {
-          "ingredient": "tomato",
-          "grams": 100
-        },
-        {
-          "ingredient": "onion",
-          "grams": 80
-        },
-        {
-          "ingredient": "garlic",
-          "grams": 10
-        },
-        {
-          "ingredient": "ginger",
-          "grams": 10
-        },
-        {
-          "ingredient": "turmeric",
-          "grams": 2
-        },
-        {
-          "ingredient": "chilli_powder",
-          "grams": 4
-        },
-        {
-          "ingredient": "coconut_milk",
-          "grams": 100
-        },
-        {
-          "ingredient": "cooking_oil",
-          "grams": 15
-        },
-        {
-          "ingredient": "salt",
-          "grams": 3
-        },
-        {
-          "ingredient": "water",
-          "grams": 150
-        }
+        { "ingredient": "white_fish", "grams": 300 },
+        { "ingredient": "tomato", "grams": 100 },
+        { "ingredient": "onion", "grams": 80 },
+        { "ingredient": "garlic", "grams": 10 },
+        { "ingredient": "ginger", "grams": 10 },
+        { "ingredient": "turmeric", "grams": 2 },
+        { "ingredient": "chilli_powder", "grams": 4 },
+        { "ingredient": "coconut_milk", "grams": 100 },
+        { "ingredient": "cooking_oil", "grams": 15 },
+        { "ingredient": "salt", "grams": 3 },
+        { "ingredient": "water", "grams": 150 }
       ],
       "steps": [
         "Cut the fish into pieces and rub with turmeric and salt.",
@@ -660,35 +332,13 @@
       "servings": 2,
       "prepMinutes": 15,
       "ingredients": [
-        {
-          "ingredient": "bread",
-          "grams": 120
-        },
-        {
-          "ingredient": "mushroom",
-          "grams": 150
-        },
-        {
-          "ingredient": "cheddar",
-          "grams": 60
-        },
-        {
-          "ingredient": "butter",
-          "grams": 10
-        },
-        {
-          "ingredient": "garlic",
-          "grams": 5
-        },
-        {
-          "ingredient": "salt",
-          "grams": 1
-        },
-        {
-          "ingredient": "black_pepper",
-          "grams": 1,
-          "optional": true
-        }
+        { "ingredient": "bread", "grams": 120 },
+        { "ingredient": "mushroom", "grams": 150 },
+        { "ingredient": "cheddar", "grams": 60 },
+        { "ingredient": "butter", "grams": 10 },
+        { "ingredient": "garlic", "grams": 5 },
+        { "ingredient": "salt", "grams": 1 },
+        { "ingredient": "black_pepper", "grams": 1, "optional": true }
       ],
       "steps": [
         "Slice the mushrooms and mince the garlic.",
@@ -704,27 +354,789 @@
       "servings": 2,
       "prepMinutes": 5,
       "ingredients": [
-        {
-          "ingredient": "banana",
-          "grams": 150
-        },
-        {
-          "ingredient": "yoghurt",
-          "grams": 200
-        },
-        {
-          "ingredient": "oats",
-          "grams": 40
-        },
-        {
-          "ingredient": "honey",
-          "grams": 15
-        }
+        { "ingredient": "banana", "grams": 150 },
+        { "ingredient": "yoghurt", "grams": 200 },
+        { "ingredient": "oats", "grams": 40 },
+        { "ingredient": "honey", "grams": 15 }
       ],
       "steps": [
         "Slice the banana.",
         "Spoon yoghurt into two bowls.",
         "Top with banana and oats and drizzle with honey."
+      ]
+    },
+    {
+      "id": 18,
+      "name": "Kiribath (Sri Lankan milk rice)",
+      "description": "Traditional Sri Lankan creamy coconut milk rice cut into diamond wedges, served with lunu miris.",
+      "servings": 4,
+      "prepMinutes": 35,
+      "ingredients": [
+        { "ingredient": "rice", "grams": 300 },
+        { "ingredient": "coconut_milk", "grams": 350 },
+        { "ingredient": "water", "grams": 450 },
+        { "ingredient": "salt", "grams": 4 },
+        { "ingredient": "pandan_leaf", "grams": 5, "optional": true }
+      ],
+      "steps": [
+        "Rinse the rice and boil it in water with pandan leaf until soft and most water is absorbed.",
+        "Stir in thick coconut milk and salt, then simmer over low heat until creamy and thick.",
+        "Press the cooked rice onto a flat tray, smooth the top, let it set slightly, and cut into diamond shapes."
+      ]
+    },
+    {
+      "id": 19,
+      "name": "Lunu miris (Sri Lankan onion chilli sambol)",
+      "description": "Fiery Sri Lankan red onion and chilli paste pounded with lime and Maldive fish.",
+      "servings": 4,
+      "prepMinutes": 10,
+      "ingredients": [
+        { "ingredient": "onion", "grams": 120 },
+        { "ingredient": "chilli_flakes", "grams": 15 },
+        { "ingredient": "maldive_fish", "grams": 15, "optional": true },
+        { "ingredient": "lime_juice", "grams": 20 },
+        { "ingredient": "salt", "grams": 3 }
+      ],
+      "steps": [
+        "Pound chilli flakes, Maldive fish, and salt together using a mortar and pestle.",
+        "Add sliced red onions and crush coarsely until juicy and combined.",
+        "Mix in fresh lime juice and serve alongside kiribath, hoppers, or string hoppers."
+      ]
+    },
+    {
+      "id": 20,
+      "name": "Sri Lankan hoppers (Appa)",
+      "description": "Crispy-edged, soft-centered fermented rice flour and coconut milk bowl pancakes.",
+      "servings": 4,
+      "prepMinutes": 45,
+      "ingredients": [
+        { "ingredient": "rice_flour", "grams": 250 },
+        { "ingredient": "coconut_milk", "grams": 250 },
+        { "ingredient": "water", "grams": 150 },
+        { "ingredient": "yeast", "grams": 3 },
+        { "ingredient": "sugar", "grams": 8 },
+        { "ingredient": "salt", "grams": 3 },
+        { "ingredient": "cooking_oil", "grams": 10 }
+      ],
+      "steps": [
+        "Dissolve yeast and sugar in warm water and let bloom for 10 minutes.",
+        "Whisk rice flour, coconut milk, salt, and yeast mixture into a smooth batter and ferment until bubbly.",
+        "Ladle batter into a lightly oiled hopper pan, swirl to coat the sides, cover, and cook until edges are lacy and crisp."
+      ]
+    },
+    {
+      "id": 21,
+      "name": "Egg hoppers (Bittara appa)",
+      "description": "Classic Sri Lankan hopper with a whole egg cooked right into the soft center.",
+      "servings": 4,
+      "prepMinutes": 45,
+      "ingredients": [
+        { "ingredient": "rice_flour", "grams": 250 },
+        { "ingredient": "coconut_milk", "grams": 250 },
+        { "ingredient": "water", "grams": 150 },
+        { "ingredient": "egg", "grams": 200 },
+        { "ingredient": "yeast", "grams": 3 },
+        { "ingredient": "sugar", "grams": 8 },
+        { "ingredient": "salt", "grams": 4 },
+        { "ingredient": "black_pepper", "grams": 2 },
+        { "ingredient": "cooking_oil", "grams": 10 }
+      ],
+      "steps": [
+        "Prepare fermented hopper batter from rice flour, coconut milk, yeast, sugar, water, and salt.",
+        "Swirl a ladle of batter into a hot, lightly oiled hopper pan.",
+        "Immediately crack an egg into the center, season with salt and black pepper, cover, and cook until the egg white sets and edges crisp."
+      ]
+    },
+    {
+      "id": 22,
+      "name": "String hoppers (Idiyappam)",
+      "description": "Delicate steamed nests of pressed roasted rice flour noodles.",
+      "servings": 4,
+      "prepMinutes": 30,
+      "ingredients": [
+        { "ingredient": "rice_flour", "grams": 250 },
+        { "ingredient": "water", "grams": 220 },
+        { "ingredient": "salt", "grams": 3 },
+        { "ingredient": "grated_coconut", "grams": 30, "optional": true }
+      ],
+      "steps": [
+        "Mix roasted rice flour and salt, then gradually stir in boiling water to form a smooth, pliable dough.",
+        "Load the dough into a string hopper press and squeeze thin noodles in circular patterns onto steamer mats.",
+        "Steam over boiling water for 5 to 7 minutes until cooked through and serve with kiri hodi and pol sambol."
+      ]
+    },
+    {
+      "id": 23,
+      "name": "Pittu",
+      "description": "Steamed cylinders of lightly roasted rice flour and fresh grated coconut.",
+      "servings": 3,
+      "prepMinutes": 30,
+      "ingredients": [
+        { "ingredient": "rice_flour", "grams": 200 },
+        { "ingredient": "grated_coconut", "grams": 120 },
+        { "ingredient": "water", "grams": 80 },
+        { "ingredient": "salt", "grams": 3 }
+      ],
+      "steps": [
+        "Rub salted warm water into rice flour with your fingertips until coarse, pea-sized crumbs form.",
+        "Gently fold in the fresh grated coconut without packing it down.",
+        "Layer loosely into a pittu steamer cylinder and steam for 10 to 12 minutes until fragrant."
+      ]
+    },
+    {
+      "id": 24,
+      "name": "Pol roti (Sri Lankan coconut flatbread)",
+      "description": "Soft, hearty griddle-cooked flatbread made with wheat flour, grated coconut, and green chillies.",
+      "servings": 4,
+      "prepMinutes": 25,
+      "ingredients": [
+        { "ingredient": "wheat_flour", "grams": 250 },
+        { "ingredient": "grated_coconut", "grams": 120 },
+        { "ingredient": "onion", "grams": 50 },
+        { "ingredient": "green_chilli", "grams": 10 },
+        { "ingredient": "curry_leaves", "grams": 5 },
+        { "ingredient": "water", "grams": 100 },
+        { "ingredient": "salt", "grams": 3 },
+        { "ingredient": "cooking_oil", "grams": 10 }
+      ],
+      "steps": [
+        "Combine wheat flour, grated coconut, finely chopped onion, green chilli, curry leaves, and salt.",
+        "Add water gradually and knead into a soft dough.",
+        "Divide into balls, flatten into discs, and cook on a hot lightly oiled skillet until golden brown spots appear on both sides."
+      ]
+    },
+    {
+      "id": 25,
+      "name": "Chicken kottu roti",
+      "description": "Sri Lanka's iconic street food of chopped godamba flatbread stir-fried with chicken curry, egg, and vegetables.",
+      "servings": 3,
+      "prepMinutes": 35,
+      "ingredients": [
+        { "ingredient": "wheat_flour", "grams": 250 },
+        { "ingredient": "chicken_breast", "grams": 200 },
+        { "ingredient": "egg", "grams": 100 },
+        { "ingredient": "cabbage", "grams": 100 },
+        { "ingredient": "carrot", "grams": 70 },
+        { "ingredient": "leeks", "grams": 60 },
+        { "ingredient": "onion", "grams": 60 },
+        { "ingredient": "garlic", "grams": 10 },
+        { "ingredient": "ginger", "grams": 10 },
+        { "ingredient": "roasted_curry_powder", "grams": 10 },
+        { "ingredient": "chilli_flakes", "grams": 5 },
+        { "ingredient": "curry_leaves", "grams": 5 },
+        { "ingredient": "soy_sauce", "grams": 15 },
+        { "ingredient": "cooking_oil", "grams": 30 },
+        { "ingredient": "water", "grams": 130 },
+        { "ingredient": "salt", "grams": 4 }
+      ],
+      "steps": [
+        "Knead wheat flour, salt, oil, and water into thin flatbreads (godamba roti), cook on a griddle, and shred into strips.",
+        "Cook diced chicken with garlic, ginger, roasted curry powder, and curry leaves until tender with a little gravy.",
+        "Scramble eggs on a hot flat pan, add shredded cabbage, carrot, leeks, onion, and chilli flakes, and stir-fry briskly.",
+        "Toss in the chopped roti strips, chicken, gravy, and soy sauce, chopping and mixing together until piping hot."
+      ]
+    },
+    {
+      "id": 26,
+      "name": "Sri Lankan chicken curry (Kukul mas curry)",
+      "description": "Rich, aromatic Sri Lankan chicken curry simmered with roasted curry powder, pandan, and coconut milk.",
+      "servings": 4,
+      "prepMinutes": 45,
+      "ingredients": [
+        { "ingredient": "chicken_thigh", "grams": 500 },
+        { "ingredient": "onion", "grams": 100 },
+        { "ingredient": "tomato", "grams": 80 },
+        { "ingredient": "garlic", "grams": 15 },
+        { "ingredient": "ginger", "grams": 15 },
+        { "ingredient": "roasted_curry_powder", "grams": 18 },
+        { "ingredient": "chilli_powder", "grams": 8 },
+        { "ingredient": "turmeric", "grams": 2 },
+        { "ingredient": "cinnamon", "grams": 2 },
+        { "ingredient": "cardamom", "grams": 2 },
+        { "ingredient": "curry_leaves", "grams": 5 },
+        { "ingredient": "pandan_leaf", "grams": 5 },
+        { "ingredient": "coconut_milk", "grams": 200 },
+        { "ingredient": "cooking_oil", "grams": 20 },
+        { "ingredient": "water", "grams": 150 },
+        { "ingredient": "salt", "grams": 4 }
+      ],
+      "steps": [
+        "Marinate chicken pieces with roasted curry powder, chilli powder, turmeric, and salt for 15 minutes.",
+        "Saute onion, garlic, ginger, curry leaves, pandan leaf, cinnamon, and cardamom in oil until golden.",
+        "Add marinated chicken and sear for 5 minutes, then stir in chopped tomato and water.",
+        "Simmer covered until chicken is tender, pour in coconut milk, and cook 5 minutes more."
+      ]
+    },
+    {
+      "id": 27,
+      "name": "Fish ambul thiyal (Sour fish curry)",
+      "description": "Traditional Southern Sri Lankan dry-style dark tuna curry spiced with black pepper and tangy goraka.",
+      "servings": 4,
+      "prepMinutes": 45,
+      "ingredients": [
+        { "ingredient": "tuna_fresh", "grams": 500 },
+        { "ingredient": "goraka", "grams": 25 },
+        { "ingredient": "black_pepper", "grams": 10 },
+        { "ingredient": "garlic", "grams": 15 },
+        { "ingredient": "ginger", "grams": 10 },
+        { "ingredient": "curry_leaves", "grams": 5 },
+        { "ingredient": "pandan_leaf", "grams": 5 },
+        { "ingredient": "cinnamon", "grams": 2 },
+        { "ingredient": "turmeric", "grams": 2 },
+        { "ingredient": "salt", "grams": 4 },
+        { "ingredient": "water", "grams": 150 }
+      ],
+      "steps": [
+        "Soak goraka in warm water until soft, then grind into a smooth paste with black pepper, garlic, ginger, turmeric, and salt.",
+        "Coat cubed firm tuna pieces evenly with the spice paste.",
+        "Line a clay or heavy pot with curry leaves, pandan leaf, and cinnamon, arrange the fish inside, and add water.",
+        "Simmer gently until the fish is cooked through and the liquid reduces to a thick dark coating."
+      ]
+    },
+    {
+      "id": 28,
+      "name": "Polos curry (Young green jackfruit curry)",
+      "description": "Slow-cooked tender young jackfruit chunks in dark roasted spices and creamy coconut milk.",
+      "servings": 4,
+      "prepMinutes": 55,
+      "ingredients": [
+        { "ingredient": "young_jackfruit", "grams": 500 },
+        { "ingredient": "coconut_milk", "grams": 250 },
+        { "ingredient": "onion", "grams": 80 },
+        { "ingredient": "garlic", "grams": 12 },
+        { "ingredient": "ginger", "grams": 10 },
+        { "ingredient": "roasted_curry_powder", "grams": 15 },
+        { "ingredient": "chilli_powder", "grams": 6 },
+        { "ingredient": "turmeric", "grams": 2 },
+        { "ingredient": "goraka", "grams": 10 },
+        { "ingredient": "curry_leaves", "grams": 5 },
+        { "ingredient": "pandan_leaf", "grams": 5 },
+        { "ingredient": "mustard_seeds", "grams": 2 },
+        { "ingredient": "salt", "grams": 4 },
+        { "ingredient": "water", "grams": 200 }
+      ],
+      "steps": [
+        "Cut young green jackfruit into bite-sized chunks and mix with roasted curry powder, chilli powder, turmeric, and salt.",
+        "Place in a pot with onion, garlic, ginger, goraka, curry leaves, pandan, water, and half the coconut milk.",
+        "Simmer covered over low heat until the jackfruit is meaty and fork-tender.",
+        "Add the remaining thick coconut milk and simmer until rich and dark."
+      ]
+    },
+    {
+      "id": 29,
+      "name": "Wambatu moju (Sri Lankan caramelized eggplant pickle)",
+      "description": "Sweet, sour, and spicy fried eggplant relish preserved with vinegar, sugar, and mustard.",
+      "servings": 6,
+      "prepMinutes": 40,
+      "ingredients": [
+        { "ingredient": "eggplant", "grams": 400 },
+        { "ingredient": "onion", "grams": 100 },
+        { "ingredient": "green_chilli", "grams": 25 },
+        { "ingredient": "garlic", "grams": 10 },
+        { "ingredient": "ginger", "grams": 10 },
+        { "ingredient": "vinegar", "grams": 45 },
+        { "ingredient": "sugar", "grams": 25 },
+        { "ingredient": "mustard_seeds", "grams": 4 },
+        { "ingredient": "chilli_powder", "grams": 5 },
+        { "ingredient": "turmeric", "grams": 2 },
+        { "ingredient": "cooking_oil", "grams": 80 },
+        { "ingredient": "salt", "grams": 3 }
+      ],
+      "steps": [
+        "Slice eggplant into thin batons, toss with turmeric and salt, and deep-fry until golden brown; drain well.",
+        "Grind mustard seeds, garlic, and ginger with a splash of vinegar into a paste.",
+        "Simmer the paste, remaining vinegar, sugar, and chilli powder in a pan until glossy.",
+        "Fold in the fried eggplant, sliced red onions, and green chillies until coated."
+      ]
+    },
+    {
+      "id": 30,
+      "name": "Gotukola sambol (Pennywort salad)",
+      "description": "Fresh, nutrient-packed Sri Lankan salad of finely shredded pennywort leaves, grated coconut, onion, and lime.",
+      "servings": 3,
+      "prepMinutes": 15,
+      "ingredients": [
+        { "ingredient": "gotukola", "grams": 120 },
+        { "ingredient": "grated_coconut", "grams": 60 },
+        { "ingredient": "onion", "grams": 40 },
+        { "ingredient": "green_chilli", "grams": 8 },
+        { "ingredient": "maldive_fish", "grams": 10, "optional": true },
+        { "ingredient": "lime_juice", "grams": 15 },
+        { "ingredient": "salt", "grams": 2 }
+      ],
+      "steps": [
+        "Wash and dry the gotukola leaves thoroughly, then slice them into very fine ribbons.",
+        "Toss gently with freshly grated coconut, finely sliced red onion, green chilli, and Maldive fish.",
+        "Season with salt and fresh lime juice right before serving with rice and curry."
+      ]
+    },
+    {
+      "id": 31,
+      "name": "Kiri hodi (Sri Lankan coconut milk gravy)",
+      "description": "Light, fragrant turmeric and coconut milk gravy served with string hoppers, hoppers, or pittu.",
+      "servings": 4,
+      "prepMinutes": 15,
+      "ingredients": [
+        { "ingredient": "coconut_milk", "grams": 300 },
+        { "ingredient": "water", "grams": 150 },
+        { "ingredient": "onion", "grams": 50 },
+        { "ingredient": "garlic", "grams": 8 },
+        { "ingredient": "green_chilli", "grams": 10 },
+        { "ingredient": "curry_leaves", "grams": 5 },
+        { "ingredient": "pandan_leaf", "grams": 4 },
+        { "ingredient": "turmeric", "grams": 2 },
+        { "ingredient": "lime_juice", "grams": 10 },
+        { "ingredient": "salt", "grams": 3 }
+      ],
+      "steps": [
+        "Combine thin coconut milk, water, sliced onion, garlic, green chilli, curry leaves, pandan leaf, turmeric, and salt in a saucepan.",
+        "Bring to a gentle simmer while stirring continuously so the coconut milk does not split.",
+        "Simmer for 5 minutes until onions soften, remove from heat, and stir in lime juice."
+      ]
+    },
+    {
+      "id": 32,
+      "name": "Devilled chicken (Sri Lankan)",
+      "description": "Sweet, spicy, and tangy stir-fried chicken with onions, bell peppers, tomatoes, and chilli flakes.",
+      "servings": 3,
+      "prepMinutes": 30,
+      "ingredients": [
+        { "ingredient": "chicken_breast", "grams": 350 },
+        { "ingredient": "onion", "grams": 100 },
+        { "ingredient": "bell_pepper", "grams": 80 },
+        { "ingredient": "tomato", "grams": 80 },
+        { "ingredient": "green_chilli", "grams": 15 },
+        { "ingredient": "garlic", "grams": 10 },
+        { "ingredient": "ginger", "grams": 10 },
+        { "ingredient": "tomato_sauce", "grams": 40 },
+        { "ingredient": "soy_sauce", "grams": 15 },
+        { "ingredient": "chilli_flakes", "grams": 8 },
+        { "ingredient": "sugar", "grams": 8 },
+        { "ingredient": "cooking_oil", "grams": 30 },
+        { "ingredient": "salt", "grams": 3 }
+      ],
+      "steps": [
+        "Season diced chicken with salt and fry in hot oil until golden and cooked through; set aside.",
+        "Stir-fry garlic, ginger, chunky onion wedges, bell pepper, and green chillies over high heat for 2 minutes.",
+        "Add tomato wedges, tomato sauce, soy sauce, chilli flakes, and sugar, tossing into a glossy glaze.",
+        "Return the chicken and toss until evenly coated."
+      ]
+    },
+    {
+      "id": 33,
+      "name": "Sri Lankan fish cutlets",
+      "description": "Popular Sri Lankan short eat of spiced mackerel or tuna and potato balls, breaded and deep-fried.",
+      "servings": 6,
+      "prepMinutes": 45,
+      "ingredients": [
+        { "ingredient": "tuna", "grams": 200 },
+        { "ingredient": "potato", "grams": 200 },
+        { "ingredient": "onion", "grams": 60 },
+        { "ingredient": "green_chilli", "grams": 10 },
+        { "ingredient": "garlic", "grams": 8 },
+        { "ingredient": "ginger", "grams": 8 },
+        { "ingredient": "curry_leaves", "grams": 5 },
+        { "ingredient": "black_pepper", "grams": 3 },
+        { "ingredient": "turmeric", "grams": 1 },
+        { "ingredient": "lime_juice", "grams": 10 },
+        { "ingredient": "egg", "grams": 50 },
+        { "ingredient": "breadcrumbs", "grams": 80 },
+        { "ingredient": "cooking_oil", "grams": 100 },
+        { "ingredient": "salt", "grams": 3 }
+      ],
+      "steps": [
+        "Boil and mash the potatoes.",
+        "Saute onion, garlic, ginger, green chilli, and curry leaves, then add flaked fish, black pepper, turmeric, and salt.",
+        "Mix the spiced fish with mashed potato and lime juice, then roll into ping-pong-sized balls.",
+        "Dip each ball in beaten egg, coat in breadcrumbs, and deep-fry until crisp and golden brown."
+      ]
+    },
+    {
+      "id": 34,
+      "name": "Parippu wade (Sri Lankan dhal fritters)",
+      "description": "Crunchy street-food lentil patties studded with red onions, green chillies, and curry leaves.",
+      "servings": 4,
+      "prepMinutes": 35,
+      "ingredients": [
+        { "ingredient": "chana_dal", "grams": 200 },
+        { "ingredient": "onion", "grams": 70 },
+        { "ingredient": "green_chilli", "grams": 15 },
+        { "ingredient": "curry_leaves", "grams": 6 },
+        { "ingredient": "chilli_flakes", "grams": 5 },
+        { "ingredient": "fennel_seeds", "grams": 2 },
+        { "ingredient": "salt", "grams": 3 },
+        { "ingredient": "cooking_oil", "grams": 100 }
+      ],
+      "steps": [
+        "Soak chana dal for 2 hours, drain well, and pulse coarsely without water.",
+        "Mix the coarse lentil paste with finely chopped onion, green chillies, curry leaves, chilli flakes, fennel seeds, and salt.",
+        "Shape into small flattened discs and deep-fry in medium-hot oil until crunchy and golden."
+      ]
+    },
+    {
+      "id": 35,
+      "name": "Ulundu wade (Savory lentil doughnuts)",
+      "description": "Crispy-outside, fluffy-inside South Asian and Sri Lankan black gram fritter rings.",
+      "servings": 4,
+      "prepMinutes": 35,
+      "ingredients": [
+        { "ingredient": "urad_dal", "grams": 200 },
+        { "ingredient": "onion", "grams": 50 },
+        { "ingredient": "green_chilli", "grams": 10 },
+        { "ingredient": "ginger", "grams": 8 },
+        { "ingredient": "curry_leaves", "grams": 5 },
+        { "ingredient": "black_pepper", "grams": 2 },
+        { "ingredient": "salt", "grams": 3 },
+        { "ingredient": "cooking_oil", "grams": 100 }
+      ],
+      "steps": [
+        "Soak urad dal for 3 hours, drain, and grind with minimal water into a thick, airy batter.",
+        "Fold in finely chopped onion, green chilli, ginger, curry leaves, black pepper, and salt.",
+        "Shape into rings with wet hands and deep-fry until golden brown and crisp."
+      ]
+    },
+    {
+      "id": 36,
+      "name": "Mutton rolls (Sri Lankan Chinese rolls)",
+      "description": "Crispy breaded pancake rolls stuffed with spicy curried mutton and potato filling.",
+      "servings": 6,
+      "prepMinutes": 55,
+      "ingredients": [
+        { "ingredient": "mutton", "grams": 250 },
+        { "ingredient": "potato", "grams": 150 },
+        { "ingredient": "wheat_flour", "grams": 150 },
+        { "ingredient": "egg", "grams": 100 },
+        { "ingredient": "milk", "grams": 150 },
+        { "ingredient": "onion", "grams": 70 },
+        { "ingredient": "garlic", "grams": 8 },
+        { "ingredient": "ginger", "grams": 8 },
+        { "ingredient": "roasted_curry_powder", "grams": 10 },
+        { "ingredient": "curry_leaves", "grams": 5 },
+        { "ingredient": "breadcrumbs", "grams": 90 },
+        { "ingredient": "water", "grams": 100 },
+        { "ingredient": "cooking_oil", "grams": 120 },
+        { "ingredient": "salt", "grams": 4 }
+      ],
+      "steps": [
+        "Cook minced mutton with onion, garlic, ginger, roasted curry powder, curry leaves, and salt, then mix in boiled diced potato.",
+        "Whisk wheat flour, 1 egg, milk, water, and salt into a thin crepe batter and cook thin pancakes in a skillet.",
+        "Place a spoonful of filling on each pancake, fold the sides, and roll tightly.",
+        "Dip rolls in beaten egg, coat with breadcrumbs, and deep-fry until golden and crunchy."
+      ]
+    },
+    {
+      "id": 37,
+      "name": "Elawalu roti (Sri Lankan vegetable triangle roti)",
+      "description": "Folded griddle-toasted flatbread pockets filled with spiced potato, carrot, and leek curry.",
+      "servings": 4,
+      "prepMinutes": 40,
+      "ingredients": [
+        { "ingredient": "wheat_flour", "grams": 250 },
+        { "ingredient": "potato", "grams": 200 },
+        { "ingredient": "carrot", "grams": 80 },
+        { "ingredient": "leeks", "grams": 60 },
+        { "ingredient": "onion", "grams": 60 },
+        { "ingredient": "green_chilli", "grams": 10 },
+        { "ingredient": "curry_powder", "grams": 8 },
+        { "ingredient": "turmeric", "grams": 2 },
+        { "ingredient": "curry_leaves", "grams": 5 },
+        { "ingredient": "water", "grams": 130 },
+        { "ingredient": "cooking_oil", "grams": 25 },
+        { "ingredient": "salt", "grams": 4 }
+      ],
+      "steps": [
+        "Knead wheat flour, salt, oil, and water into a soft dough and rest for 20 minutes.",
+        "Cook diced potato, carrot, leeks, onion, green chilli, curry leaves, curry powder, and turmeric until dry and tender.",
+        "Roll dough balls into thin circles, place filling in the center, and fold into neat triangles.",
+        "Toast on a hot skillet, browning all flat sides and edges."
+      ]
+    },
+    {
+      "id": 38,
+      "name": "Watalappam (Sri Lankan coconut custard)",
+      "description": "Traditional spiced Sri Lankan steamed custard made with rich kithul jaggery, coconut milk, eggs, and cardamom.",
+      "servings": 6,
+      "prepMinutes": 45,
+      "ingredients": [
+        { "ingredient": "coconut_milk", "grams": 300 },
+        { "ingredient": "jaggery", "grams": 200 },
+        { "ingredient": "egg", "grams": 250 },
+        { "ingredient": "cardamom", "grams": 3 },
+        { "ingredient": "cashew_nuts", "grams": 30, "optional": true },
+        { "ingredient": "salt", "grams": 1 }
+      ],
+      "steps": [
+        "Dissolve grated kithul jaggery in warm coconut milk and allow to cool.",
+        "Whisk eggs gently with crushed cardamom and a pinch of salt, then strain in the jaggery-coconut mixture.",
+        "Pour into a heatproof dish, scatter cashew nuts on top, cover with foil, and steam for 30 to 35 minutes until set."
+      ]
+    },
+    {
+      "id": 39,
+      "name": "Kokis (Sri Lankan crispy rosette cookies)",
+      "description": "Crunchy, golden deep-fried festive rice flour and coconut milk cookies shaped with a traditional mold.",
+      "servings": 8,
+      "prepMinutes": 40,
+      "ingredients": [
+        { "ingredient": "rice_flour", "grams": 200 },
+        { "ingredient": "coconut_milk", "grams": 220 },
+        { "ingredient": "egg", "grams": 50 },
+        { "ingredient": "turmeric", "grams": 2 },
+        { "ingredient": "sugar", "grams": 10 },
+        { "ingredient": "salt", "grams": 3 },
+        { "ingredient": "cooking_oil", "grams": 150 }
+      ],
+      "steps": [
+        "Whisk rice flour, coconut milk, egg, turmeric, sugar, and salt into a smooth, pourable batter.",
+        "Heat oil in a deep pan and dip a brass kokis mold into the hot oil to warm it.",
+        "Dip the hot mold three-quarters into the batter, then submerge in hot oil until the cookie detaches and fries crisp and golden."
+      ]
+    },
+    {
+      "id": 40,
+      "name": "Buffalo curd with kithul treacle (Meekiri saha pani)",
+      "description": "Classic Sri Lankan dessert of creamy clay-pot buffalo curd drizzled with dark kithul palm treacle.",
+      "servings": 2,
+      "prepMinutes": 5,
+      "ingredients": [
+        { "ingredient": "curd", "grams": 300 },
+        { "ingredient": "kithul_treacle", "grams": 60 }
+      ],
+      "steps": [
+        "Spoon chilled thick buffalo curd into serving bowls.",
+        "Drizzle generously with pure kithul treacle and serve immediately."
+      ]
+    },
+    {
+      "id": 41,
+      "name": "Pizza Margherita",
+      "description": "Traditional Neapolitan-style pizza topped with crushed tomatoes, fresh mozzarella, basil, and olive oil.",
+      "servings": 2,
+      "prepMinutes": 50,
+      "ingredients": [
+        { "ingredient": "wheat_flour", "grams": 250 },
+        { "ingredient": "water", "grams": 160 },
+        { "ingredient": "yeast", "grams": 4 },
+        { "ingredient": "crushed_tomatoes", "grams": 150 },
+        { "ingredient": "mozzarella", "grams": 150 },
+        { "ingredient": "basil", "grams": 10 },
+        { "ingredient": "olive_oil", "grams": 20 },
+        { "ingredient": "salt", "grams": 5 }
+      ],
+      "steps": [
+        "Knead wheat flour, water, yeast, salt, and half the olive oil into a smooth dough and let rise until doubled.",
+        "Stretch the dough into a thin round base and spread crushed tomatoes seasoned with salt over top.",
+        "Add torn fresh mozzarella and bake in a very hot oven until the crust blisters and cheese bubbles.",
+        "Finish with fresh basil leaves and a drizzle of extra virgin olive oil."
+      ]
+    },
+    {
+      "id": 42,
+      "name": "Spaghetti alla Carbonara",
+      "description": "Classic Roman pasta tossed with crispy guanciale or pancetta, egg yolks, Pecorino Romano, and black pepper.",
+      "servings": 2,
+      "prepMinutes": 25,
+      "ingredients": [
+        { "ingredient": "spaghetti", "grams": 200 },
+        { "ingredient": "pancetta", "grams": 100 },
+        { "ingredient": "egg", "grams": 100 },
+        { "ingredient": "pecorino", "grams": 60 },
+        { "ingredient": "black_pepper", "grams": 4 },
+        { "ingredient": "salt", "grams": 3 }
+      ],
+      "steps": [
+        "Boil spaghetti in salted water until al dente, reserving a cup of starchy pasta water.",
+        "Crisp diced pancetta or guanciale in a skillet over medium heat until the fat renders.",
+        "Whisk eggs with grated Pecorino Romano and freshly cracked black pepper.",
+        "Toss hot drained pasta in the skillet off the heat, quickly stirring in the egg mixture and splashes of pasta water until silky."
+      ]
+    },
+    {
+      "id": 43,
+      "name": "Lasagna alla Bolognese",
+      "description": "Traditional baked Italian pasta layers with rich beef ragu, creamy bechamel sauce, and Parmesan.",
+      "servings": 6,
+      "prepMinutes": 75,
+      "ingredients": [
+        { "ingredient": "lasagna_sheets", "grams": 250 },
+        { "ingredient": "ground_beef", "grams": 400 },
+        { "ingredient": "crushed_tomatoes", "grams": 400 },
+        { "ingredient": "onion", "grams": 80 },
+        { "ingredient": "carrot", "grams": 60 },
+        { "ingredient": "garlic", "grams": 10 },
+        { "ingredient": "milk", "grams": 400 },
+        { "ingredient": "butter", "grams": 40 },
+        { "ingredient": "wheat_flour", "grams": 40 },
+        { "ingredient": "parmesan", "grams": 80 },
+        { "ingredient": "mozzarella", "grams": 120 },
+        { "ingredient": "olive_oil", "grams": 20 },
+        { "ingredient": "salt", "grams": 5 },
+        { "ingredient": "black_pepper", "grams": 2 }
+      ],
+      "steps": [
+        "Saute finely diced onion, carrot, and garlic in olive oil, brown the ground beef, and simmer with crushed tomatoes and salt for 30 minutes.",
+        "Make a bechamel sauce by melting butter, whisking in flour, and gradually stirring in warm milk until thick.",
+        "Layer ragu, lasagna sheets, bechamel, mozzarella, and Parmesan in a baking dish.",
+        "Bake at 190°C (375°F) for 35 minutes until golden and bubbling, then rest 15 minutes before slicing."
+      ]
+    },
+    {
+      "id": 44,
+      "name": "Risotto ai Funghi (Mushroom risotto)",
+      "description": "Creamy Northern Italian Arborio rice dish slow-simmered with savoury mushrooms, broth, butter, and Parmesan.",
+      "servings": 3,
+      "prepMinutes": 40,
+      "ingredients": [
+        { "ingredient": "arborio_rice", "grams": 240 },
+        { "ingredient": "mushroom", "grams": 250 },
+        { "ingredient": "chicken_broth", "grams": 800 },
+        { "ingredient": "onion", "grams": 60 },
+        { "ingredient": "garlic", "grams": 8 },
+        { "ingredient": "butter", "grams": 40 },
+        { "ingredient": "olive_oil", "grams": 15 },
+        { "ingredient": "parmesan", "grams": 60 },
+        { "ingredient": "salt", "grams": 3 },
+        { "ingredient": "black_pepper", "grams": 2 }
+      ],
+      "steps": [
+        "Saute sliced mushrooms in olive oil until browned, then set aside.",
+        "Soften finely chopped onion and garlic in half the butter, add Arborio rice, and toast for 2 minutes.",
+        "Ladle in warm broth one scoop at a time, stirring frequently until absorbed before adding more.",
+        "When the rice is creamy and al dente, fold in the mushrooms, remaining butter, and grated Parmesan."
+      ]
+    },
+    {
+      "id": 45,
+      "name": "Tomato basil bruschetta",
+      "description": "Classic Italian antipasto of grilled rustic bread rubbed with garlic and topped with marinated tomatoes and basil.",
+      "servings": 4,
+      "prepMinutes": 15,
+      "ingredients": [
+        { "ingredient": "bread", "grams": 200 },
+        { "ingredient": "tomato", "grams": 250 },
+        { "ingredient": "basil", "grams": 15 },
+        { "ingredient": "garlic", "grams": 10 },
+        { "ingredient": "olive_oil", "grams": 30 },
+        { "ingredient": "salt", "grams": 3 },
+        { "ingredient": "black_pepper", "grams": 1 }
+      ],
+      "steps": [
+        "Dice ripe tomatoes and toss with torn basil, olive oil, salt, and black pepper; let marinate 10 minutes.",
+        "Slice the bread, brush lightly with olive oil, and toast or grill until crisp.",
+        "Rub the warm toast with a halved raw garlic clove and spoon the tomato mixture on top."
+      ]
+    },
+    {
+      "id": 46,
+      "name": "Caprese salad (Insalata Caprese)",
+      "description": "Simple, fresh salad from Capri with sliced ripe tomatoes, fresh mozzarella, sweet basil, and extra virgin olive oil.",
+      "servings": 2,
+      "prepMinutes": 10,
+      "ingredients": [
+        { "ingredient": "tomato", "grams": 250 },
+        { "ingredient": "mozzarella", "grams": 200 },
+        { "ingredient": "basil", "grams": 15 },
+        { "ingredient": "olive_oil", "grams": 25 },
+        { "ingredient": "salt", "grams": 2 },
+        { "ingredient": "black_pepper", "grams": 1, "optional": true }
+      ],
+      "steps": [
+        "Slice the tomatoes and fresh mozzarella into even rounds.",
+        "Arrange alternating slices on a platter and tuck whole fresh basil leaves between them.",
+        "Drizzle generously with extra virgin olive oil and season with salt and black pepper."
+      ]
+    },
+    {
+      "id": 47,
+      "name": "Spaghetti aglio e olio",
+      "description": "Traditional Neapolitan pantry pasta tossed with golden garlic, extra virgin olive oil, and chilli flakes.",
+      "servings": 2,
+      "prepMinutes": 15,
+      "ingredients": [
+        { "ingredient": "spaghetti", "grams": 200 },
+        { "ingredient": "olive_oil", "grams": 45 },
+        { "ingredient": "garlic", "grams": 20 },
+        { "ingredient": "chilli_flakes", "grams": 3 },
+        { "ingredient": "parmesan", "grams": 30, "optional": true },
+        { "ingredient": "salt", "grams": 3 }
+      ],
+      "steps": [
+        "Cook spaghetti in salted boiling water until al dente, reserving half a cup of pasta water.",
+        "Gently warm thinly sliced garlic and chilli flakes in olive oil until the garlic turns pale gold.",
+        "Toss the drained spaghetti and a splash of pasta water into the garlic oil until emulsified, then serve."
+      ]
+    },
+    {
+      "id": 48,
+      "name": "Trofie or spaghetti al Pesto Genovese",
+      "description": "Fragrant Ligurian pasta coated in fresh basil, pine nut, garlic, Parmesan, and olive oil pesto.",
+      "servings": 2,
+      "prepMinutes": 20,
+      "ingredients": [
+        { "ingredient": "spaghetti", "grams": 200 },
+        { "ingredient": "basil", "grams": 50 },
+        { "ingredient": "pine_nuts", "grams": 30 },
+        { "ingredient": "parmesan", "grams": 40 },
+        { "ingredient": "pecorino", "grams": 20 },
+        { "ingredient": "garlic", "grams": 5 },
+        { "ingredient": "olive_oil", "grams": 60 },
+        { "ingredient": "salt", "grams": 2 }
+      ],
+      "steps": [
+        "Blend or pound fresh basil leaves, pine nuts, garlic, and salt into a paste.",
+        "Stir in grated Parmesan, Pecorino, and extra virgin olive oil to form a vibrant green sauce.",
+        "Toss hot cooked pasta with the pesto off the heat, loosening with a tablespoon of pasta cooking water."
+      ]
+    },
+    {
+      "id": 49,
+      "name": "Minestrone soup",
+      "description": "Hearty traditional Italian vegetable, bean, and pasta soup simmered in a rich tomato broth.",
+      "servings": 4,
+      "prepMinutes": 45,
+      "ingredients": [
+        { "ingredient": "cannellini_beans", "grams": 200 },
+        { "ingredient": "tomato", "grams": 200 },
+        { "ingredient": "carrot", "grams": 100 },
+        { "ingredient": "potato", "grams": 120 },
+        { "ingredient": "zucchini", "grams": 100 },
+        { "ingredient": "cabbage", "grams": 100 },
+        { "ingredient": "onion", "grams": 80 },
+        { "ingredient": "garlic", "grams": 10 },
+        { "ingredient": "spaghetti", "grams": 60 },
+        { "ingredient": "chicken_broth", "grams": 900 },
+        { "ingredient": "olive_oil", "grams": 20 },
+        { "ingredient": "oregano", "grams": 2 },
+        { "ingredient": "parmesan", "grams": 30, "optional": true },
+        { "ingredient": "salt", "grams": 4 },
+        { "ingredient": "black_pepper", "grams": 2 }
+      ],
+      "steps": [
+        "Saute diced onion, carrot, and garlic in olive oil until softened.",
+        "Add diced potato, zucchini, cabbage, chopped tomatoes, oregano, and broth; simmer for 20 minutes.",
+        "Stir in cooked cannellini beans and broken spaghetti pieces, cooking 10 minutes until pasta is tender.",
+        "Season with salt and pepper and serve topped with grated Parmesan."
+      ]
+    },
+    {
+      "id": 50,
+      "name": "Tiramisu",
+      "description": "Iconic Venetian layered dessert of espresso-dipped ladyfingers, whipped mascarpone cream, and cocoa.",
+      "servings": 6,
+      "prepMinutes": 35,
+      "ingredients": [
+        { "ingredient": "ladyfingers", "grams": 200 },
+        { "ingredient": "mascarpone", "grams": 250 },
+        { "ingredient": "egg", "grams": 150 },
+        { "ingredient": "sugar", "grams": 75 },
+        { "ingredient": "espresso", "grams": 180 },
+        { "ingredient": "cocoa_powder", "grams": 15 }
+      ],
+      "steps": [
+        "Whisk egg yolks with sugar until pale, then fold in smooth mascarpone cheese.",
+        "Whip egg whites to stiff peaks and gently fold into the mascarpone mixture.",
+        "Briefly dip ladyfingers into cooled espresso and layer them in a dish with the mascarpone cream.",
+        "Chill for at least 4 hours and dust generously with cocoa powder before serving."
       ]
     }
   ]
