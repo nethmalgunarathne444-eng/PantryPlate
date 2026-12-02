@@ -1,3 +1,116 @@
 <resources>
-    <string name="app_name">Pantry Plate</string>
+    <string name="app_name">PantryPlate</string>
+
+    <!-- Bottom navigation -->
+    <string name="nav_pantry">Pantry</string>
+    <string name="nav_recipes">Recipes</string>
+    <string name="nav_diary">Diary</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Pantry screen -->
+    <string name="pantry_title">Your Pantry</string>
+    <string name="pantry_search_hint">Search ingredients…</string>
+    <string name="pantry_staples_note">Water, salt, black pepper &amp; cooking oil are always assumed available.</string>
+    <string name="pantry_selected_count">%d selected</string>
+    <string name="pantry_clear">Clear</string>
+    <string name="pantry_find_recipes">Find recipes</string>
+    <string name="pantry_empty_search">No ingredients match your search.</string>
+    <string name="pantry_staple_badge">Staple (always available)</string>
+
+    <!-- Recipes screen -->
+    <string name="recipes_title">Recipe Suggestions</string>
+    <string name="filter_all">All</string>
+    <string name="filter_exact">Exact match</string>
+    <string name="filter_missing_1">≤ 1 missing</string>
+    <string name="filter_missing_2">≤ 2 missing</string>
+    <string name="filter_missing_3">≤ 3 missing</string>
+    <string name="filter_favourites">Favourites</string>
+    <string name="recipes_empty_pantry_title">Select some ingredients first</string>
+    <string name="recipes_empty_pantry_subtitle">Tick what you have in your Pantry to see personalised recipe matches.</string>
+    <string name="recipes_go_to_pantry">Go to Pantry</string>
+    <string name="recipes_browse_all">Browse all recipes</string>
+    <string name="recipes_empty_filtered_title">No recipes found</string>
+    <string name="recipes_empty_filtered_subtitle">Try allowing more missing ingredients or switching off Favourites.</string>
+    <string name="recipes_match_percent">%d%% match</string>
+    <string name="recipes_all_ready">All required ingredients ready</string>
+    <string name="recipes_missing_prefix">Missing: %s</string>
+    <string name="recipes_kcal_per_serving">~%d kcal / serving</string>
+    <string name="recipes_prep_time">%d min</string>
+    <string name="recipes_servings_count">%d servings</string>
+    <string name="recipes_servings_single">1 serving</string>
+
+    <!-- Recipe detail -->
+    <string name="recipe_detail_title">Recipe</string>
+    <string name="recipe_ingredients_heading">Ingredients</string>
+    <string name="recipe_steps_heading">Instructions</string>
+    <string name="recipe_eat_this">I ate this</string>
+    <string name="recipe_optional_tag">optional</string>
+    <string name="recipe_staple_tag">staple</string>
+    <string name="recipe_have_tag">in pantry</string>
+    <string name="recipe_missing_tag">missing</string>
+    <string name="recipe_estimate_note">Calorie values are estimates per serving based on USDA FoodData Central figures and are not medical advice.</string>
+
+    <!-- Log meal sheet -->
+    <string name="log_meal_title">Log meal</string>
+    <string name="log_meal_servings">Servings</string>
+    <string name="log_meal_time">Meal time</string>
+    <string name="log_meal_total_kcal">Total: %d kcal</string>
+    <string name="log_meal_save">Save</string>
+    <string name="log_meal_cancel">Cancel</string>
+    <string name="meal_logged_snackbar">Meal logged (%d kcal)</string>
+    <string name="action_undo">Undo</string>
+
+    <!-- Meal types -->
+    <string name="meal_breakfast">Breakfast</string>
+    <string name="meal_lunch">Lunch</string>
+    <string name="meal_dinner">Dinner</string>
+    <string name="meal_snack">Snack</string>
+
+    <!-- Diary screen -->
+    <string name="diary_title">Food Diary</string>
+    <string name="diary_eaten">Eaten</string>
+    <string name="diary_target">Target</string>
+    <string name="diary_remaining">Remaining</string>
+    <string name="diary_over">Over</string>
+    <string name="diary_kcal_unit">%d kcal</string>
+    <string name="diary_no_target_prompt">Set up your profile to see your daily calorie target.</string>
+    <string name="diary_setup_profile">Set up profile</string>
+    <string name="diary_empty_title">Nothing logged yet</string>
+    <string name="diary_empty_subtitle">Find a recipe you cooked or add a custom food entry.</string>
+    <string name="diary_add_custom">Add custom food</string>
+    <string name="diary_7day_title">Past 7 days</string>
+    <string name="diary_entry_deleted">Entry deleted</string>
+    <string name="diary_disclaimer">Calorie values are estimates and not medical advice.</string>
+
+    <!-- Custom food dialog -->
+    <string name="custom_food_title">Add custom food</string>
+    <string name="custom_food_name_hint">Food name (e.g. Banana, Coffee)</string>
+    <string name="custom_food_kcal_hint">Calories (kcal)</string>
+    <string name="custom_food_name_error">Enter a food name</string>
+    <string name="custom_food_kcal_error">Enter calories between 1 and 5000</string>
+
+    <!-- Profile screen -->
+    <string name="profile_title">Your Profile</string>
+    <string name="profile_setup_title">Welcome to PantryPlate</string>
+    <string name="profile_setup_subtitle">Enter your details to calculate your daily calorie estimate. Everything stays offline on your device.</string>
+    <string name="profile_sex">Sex</string>
+    <string name="profile_male">Male</string>
+    <string name="profile_female">Female</string>
+    <string name="profile_age_hint">Age (years)</string>
+    <string name="profile_height_hint">Height (cm)</string>
+    <string name="profile_weight_hint">Weight (kg)</string>
+    <string name="profile_activity_hint">Activity level</string>
+    <string name="profile_target_label">Estimated daily target</string>
+    <string name="profile_bmr_label">Estimated BMR: %d kcal / day</string>
+    <string name="profile_target_value">%d kcal / day</string>
+    <string name="profile_save">Save profile</string>
+    <string name="profile_save_start">Save &amp; start</string>
+    <string name="profile_skip_setup">Skip for now</string>
+    <string name="profile_saved">Profile saved</string>
+    <string name="profile_age_error">Enter an age between 10 and 120</string>
+    <string name="profile_height_error">Enter a height between 80 and 250 cm</string>
+    <string name="profile_weight_error">Enter a weight between 25 and 300 kg</string>
+    <string name="profile_disclaimer">Calculated using the Mifflin-St Jeor equation to estimate maintenance calories. Values are estimates only and not medical advice.</string>
+    <string name="profile_credits_title">Data Sources &amp; Credits</string>
+    <string name="profile_credits_body">Nutrition values are sourced from USDA FoodData Central (CC0 1.0). All recipes and calorie logs are stored locally on your device.</string>
 </resources>

@@ -2,4 +2,51 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+
+    <!-- Brand palette: Fresh Sage Green + Warm Terracotta -->
+    <color name="primary">#2E7D32</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="primary_container">#C8E6C9</color>
+    <color name="on_primary_container">#0D3B12</color>
+
+    <color name="secondary">#D84315</color>
+    <color name="on_secondary">#FFFFFF</color>
+    <color name="secondary_container">#FFCCBC</color>
+    <color name="on_secondary_container">#4A1302</color>
+
+    <color name="tertiary">#00695C</color>
+    <color name="on_tertiary">#FFFFFF</color>
+
+    <color name="background">#F8FBF6</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_variant">#EEF3EC</color>
+    <color name="on_surface">#1A1C19</color>
+    <color name="on_surface_variant">#43483F</color>
+    <color name="outline">#73796E</color>
+    <color name="outline_variant">#C3C8BC</color>
+
+    <color name="error">#B3261E</color>
+    <color name="on_error">#FFFFFF</color>
+
+    <!-- Semantic match & calorie colors -->
+    <color name="match_high_bg">#E8F5E9</color>
+    <color name="match_high_fg">#1B5E20</color>
+    <color name="match_mid_bg">#FFF3E0</color>
+    <color name="match_mid_fg">#E65100</color>
+    <color name="match_low_bg">#F3F4F6</color>
+    <color name="match_low_fg">#4B5563</color>
+    <color name="over_target">#C62828</color>
+
+    <!-- Night surfaces -->
+    <color name="night_primary">#81C784</color>
+    <color name="night_on_primary">#00390F</color>
+    <color name="night_primary_container">#1B5E20</color>
+    <color name="night_on_primary_container">#C8E6C9</color>
+    <color name="night_secondary">#FF8A65</color>
+    <color name="night_on_secondary">#4E1600</color>
+    <color name="night_background">#111410</color>
+    <color name="night_surface">#1A1D18</color>
+    <color name="night_surface_variant">#262B24</color>
+    <color name="night_on_surface">#E2E3DD</color>
+    <color name="night_on_surface_variant">#C3C8BC</color>
 </resources>
