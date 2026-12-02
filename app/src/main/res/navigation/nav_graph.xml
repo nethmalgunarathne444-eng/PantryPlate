@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/pantryFragment">
+
+    <fragment
+        android:id="@+id/pantryFragment"
+        android:name="com.example.pantryplate.ui.pantry.PantryFragment"
+        android:label="@string/pantry_title"
+        tools:layout="@layout/fragment_pantry" />
+
+    <fragment
+        android:id="@+id/recipeListFragment"
+        android:name="com.example.pantryplate.ui.recipes.RecipeListFragment"
+        android:label="@string/recipes_title"
+        tools:layout="@layout/fragment_recipe_list">
+        <action
+            android:id="@+id/action_recipeList_to_recipeDetail"
+            app:destination="@id/recipeDetailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/recipeDetailFragment"
+        android:name="com.example.pantryplate.ui.recipes.RecipeDetailFragment"
+        android:label="@string/recipe_detail_title"
+        tools:layout="@layout/fragment_recipe_detail">
+        <argument
+            android:name="recipeId"
+            app:argType="long" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/diaryFragment"
+        android:name="com.example.pantryplate.ui.diary.DiaryFragment"
+        android:label="@string/diary_title"
+        tools:layout="@layout/fragment_diary" />
+
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.example.pantryplate.ui.profile.ProfileFragment"
+        android:label="@string/profile_title"
+        tools:layout="@layout/fragment_profile">
+        <argument
+            android:name="isFirstRun"
+            android:defaultValue="false"
+            app:argType="boolean" />
+    </fragment>
+</navigation>
